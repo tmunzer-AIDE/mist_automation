@@ -338,7 +338,7 @@ export class ArtifactCardComponent implements OnInit, OnDestroy {
       case 'markdown':
         return `<!DOCTYPE html><html><head>${cspScripted}${baseStyle}
           <script src="${CDN}/marked@12.0.0/marked.min.js"><\/script>
-          <script src="${CDN}/dompurify@3.0.9/dist/purify.min.js"><\/script>
+          <script src="${CDN}/dompurify@3.5.1/dist/purify.min.js"><\/script>
           ${heightScript}
           </head><body>
           <div id="content"></div>
